@@ -42,7 +42,6 @@ Customer Personality Analysis is a Data Science project that uses machine learni
 The project identifies different customer segments based on their purchasing behaviour and spending patterns. It helps businesses understand customers and improve marketing strategies.
 
 ## Dataset Link
-https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis
-
+https://www.kaggle.com/datasets/mosesmoncy/mall-customerscsv
 ## Conclusion
 This project demonstrates how unsupervised machine learning can be used for customer segmentation and data-driven business decision-making.
